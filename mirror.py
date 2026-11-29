@@ -53,3 +53,5 @@ with tempfile.TemporaryDirectory() as tmp:
             raise ValueError("Uploaded asset failed verification: " + name)
     if existing is None or existing["isDraft"]:
         gh("edit", tag, "--draft=false", "--latest=" + str(version == catalog["stable"]).lower())
+    elif json.loads(gh("view", tag, "--json", "body"))["body"].strip() != notes.read_text(encoding="utf8").strip():
+        gh("edit", tag, "--notes-file", str(notes))
