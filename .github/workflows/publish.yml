@@ -14,10 +14,17 @@ jobs:
       contents: read
     outputs:
       versions: ${{ steps.read.outputs.versions }}
+      pages_artifact: ${{ steps.read.outputs.pages_artifact }}
     steps:
       - uses: actions/checkout@v4
       - id: read
-        run: echo "versions=$(jq -c '.versions | keys' catalog.json)" >> "$GITHUB_OUTPUT"
+        run: |
+          echo "versions=$(jq -c '.versions | keys' catalog.json)" >> "$GITHUB_OUTPUT"
+          echo "pages_artifact=github-pages-$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+          name: ${{ steps.read.outputs.pages_artifact }}
   mirror:
     needs: catalog
     runs-on: ubuntu-latest
@@ -36,19 +43,16 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           RELEASE_ORIGIN: ${{ vars.AUDIMATE_RELEASE_ORIGIN }}
   pages:
-    needs: mirror
+    needs: [catalog, mirror]
     runs-on: ubuntu-latest
     permissions:
-      contents: read
       pages: write
       id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/upload-pages-artifact@v4
-        with:
-          path: site
       - id: deploy
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.catalog.outputs.pages_artifact }}
