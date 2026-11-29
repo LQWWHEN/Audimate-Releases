@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fb">
+  <meta name="description" content="用 Audimate 和朋友实时分享播放器里的声音。一起看频谱、认歌名、轮流放歌，也能上麦聊聊正在听的音乐。">
+  <title>Audimate 音乐房间 看见声音 听见彼此</title>
+  <link rel="icon" href="audimate.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="site-head shell">
+    <a class="wordmark" href="./" aria-label="Audimate 首页"><img src="audimate.svg" alt="" width="30" height="30">Audimate</a>
+    <nav aria-label="主导航">
+      <a href="index.html#about">房间介绍</a><a href="guide.html">使用指南</a><a href="index.html#downloads">下载</a>
+    </nav>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">看见声音<br>听见彼此</h1>
+        <p>把播放器里的声音实时分享给朋友，一起看频谱随音乐起伏。听到喜欢的片段，就上麦聊两句。</p>
+        <div class="hero-actions">
+          <a class="button primary" data-installer="Setup" href="https://github.com/LQWWHEN/Audimate-Releases/releases/download/v1.8.0/Audimate_Setup_Windows-x64_1.8.0.exe"><span class="windows" aria-hidden="true"></span>下载 Windows 客户端</a>
+        </div>
+        <p class="version">Windows x64 完整安装包 <span aria-hidden="true">/</span> v<span data-version>1.8.0</span> · <a href="#downloads">本版更新内容</a></p>
+      </div>
+      <img class="hero-photo" src="turntable.webp" width="1280" height="960" alt="" fetchpriority="high">
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div class="section-intro">
+        <h2 id="about-title">把正在听的这一段分享给朋友</h2>
+        <a class="text-link" href="guide.html">第一次使用？看入门指南</a>
+      </div>
+      <div class="features">
+        <article><h3>朋友不用换播放器</h3>
+          <p>在桌面端选中播放器，就能只分享它的声音，其他应用的通知音留在本机。朋友进入房间就能听到你正在放的那段前奏，省去找歌、对进度的步骤。</p></article>
+        <article><h3>把鼓点画成喜欢的样子</h3>
+          <p>桌面端的唱片外圈跟着声音起伏。挑一种预设，再细调频谱段数、低频强弱和鼓点冲击，边听边看变化。喜欢主持调的风格，也可以一键采用。</p></article>
+        <article><h3>无损音质与低延迟收听</h3>
+          <p>想细听一段录音，主持可以用 PCM 或 FLAC 无损分享，保留立体声细节。想边听边聊，可以选低延迟的 Opus。网络波动让播放落后时，点一下就能重新同步。</p></article>
+        <article><h3>听到好歌就能看歌名</h3>
+          <p>主持开启实时识曲后，Audimate 会从正在分享的音频里辨认歌曲。认出来时，大家都能看到曲名和艺人，还能一起看识别到的专辑和封面。</p></article>
+        <article><h3>把房间收进屏幕一角</h3>
+          <p>桌面窗口里，换主持、显示歌名时，唱片和按钮都留在原位。把竖屏小窗贴到屏幕边缘，用别的应用时它会收起，鼠标移回来就能继续操作。</p></article>
+        <article><h3>把下一首交给朋友</h3>
+          <p>朋友申请接替时，主持点一下同意，就轮到对方放歌。想聊聊刚才的独奏，在桌面端举手上麦，房间里的朋友也能同时听到音乐和人声。</p></article>
+      </div>
+    </section>
+
+    <section id="downloads" class="download-section" aria-labelledby="download-title">
+      <div><h2 id="download-title">下载 Audimate</h2><p>Windows x64 稳定版 <span class="release-number">v<span data-version>1.8.0</span></span></p>
+        <div id="release-notes"><h3>本版更新内容</h3><ul><li>管理员可在窗口顶部打开房间管理，对下级成员禁言、强制离场或强制主持下台。高级管理员还可任免普通管理员，并将自己的身份转给在线成员。</li><li>接任高级管理员时会收到提醒。被强制离场后保留登录，并显示可以重新进入房间的时间。</li></ul></div>
+        <a class="text-link" href="https://github.com/LQWWHEN/Audimate-Releases/releases">历次更新内容与旧版下载</a></div>
+      <div class="package-list">
+        <div><div><h3>完整安装包</h3><p>内含播放器，可离线完成安装。</p></div><a class="button primary" data-installer="Setup" href="https://github.com/LQWWHEN/Audimate-Releases/releases/download/v1.8.0/Audimate_Setup_Windows-x64_1.8.0.exe">下载完整安装包</a></div>
+        <div><div><h3>在线安装器</h3><p>运行时联网获取当前稳定版。</p></div><a class="button secondary" data-installer="Online" href="https://github.com/LQWWHEN/Audimate-Releases/releases/download/v1.8.0/Audimate_Online_Windows-x64_1.8.0.exe">下载在线安装器</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-foot shell">
+    <a class="wordmark" href="./" aria-label="Audimate 首页"><img src="audimate.svg" alt="" width="30" height="30">Audimate</a>
+    <nav aria-label="页脚导航"><a href="guide.html">使用指南</a><a href="https://github.com/LQWWHEN/Audimate-Releases/releases">历史版本</a></nav>
+  </footer>
+</body>
+</html>

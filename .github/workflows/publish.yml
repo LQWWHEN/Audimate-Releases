@@ -1,0 +1,54 @@
+name: Publish downloads and website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: public-release
+  cancel-in-progress: false
+permissions: {}
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      versions: ${{ steps.read.outputs.versions }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: read
+        run: echo "versions=$(jq -c '.versions | keys' catalog.json)" >> "$GITHUB_OUTPUT"
+  mirror:
+    needs: catalog
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        version: ${{ fromJSON(needs.catalog.outputs.versions) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 mirror.py
+        env:
+          VERSION: ${{ matrix.version }}
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_ORIGIN: ${{ vars.AUDIMATE_RELEASE_ORIGIN }}
+  pages:
+    needs: mirror
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

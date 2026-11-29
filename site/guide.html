@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fb">
+  <meta name="description" content="从第一次进入 Audimate 音乐房间到分享音乐、交接主持和上麦。">
+  <title>使用指南｜Audimate 音乐房间</title>
+  <link rel="icon" href="audimate.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="site-head shell">
+    <a class="wordmark" href="./" aria-label="Audimate 首页"><img src="audimate.svg" alt="" width="30" height="30">Audimate</a>
+    <nav aria-label="主导航">
+      <a href="index.html#about">房间介绍</a><a href="guide.html" aria-current="page">使用指南</a><a href="index.html#downloads">下载</a>
+    </nav>
+  </header>
+  <main id="main" class="shell manual">
+    <h1>使用指南</h1>
+    <div class="manual-body">
+      <nav class="contents" aria-label="本页目录">
+        <strong>本页目录</strong>
+        <a href="#join">注册与入房</a><a href="#listen">收听音乐</a><a href="#host">主持与接替</a><a href="#voice">连麦说话</a><a href="#room-management">房间管理</a><a href="#desktop-settings">桌面设置与调音</a><a href="#help">常见问题</a>
+      </nav>
+      <div class="chapters">
+        <section id="join"><h2>注册与入房</h2>
+          <p>在<a href="index.html#downloads">下载区</a>选择 Windows x64 完整安装包，安装后打开 Audimate。</p>
+          <p>第一次使用时选「注册」，填写 2 至 32 个字符的用户名和 8 至 128 个字符的密码。注册成功就会进入房间。换设备时用原账号登录即可。</p></section>
+        <section id="listen"><h2>收听音乐</h2>
+          <p>桌面端入房后自动收听。空席时可以留在房间等候，主持上台后就会开始播放，换人时会自动接入下一轮。</p>
+          <p>网络流量有限时选 Opus。如果主持在分享无损音源，可以选择「优先无损」。发现播放落后时，桌面点「立即同步」。</p></section>
+        <section id="host"><h2>主持与接替</h2>
+          <h3>用桌面端分享播放器的声音</h3><p>先打开音乐播放器，再在 Audimate 点「开始主持」，找到播放器进程并选「共享」。已经有人主持时，点「申请接替」，选好音源后提交，由现任主持确认。</p></section>
+        <section id="voice"><h2>连麦说话</h2>
+          <p>在桌面端点击底栏的举手按钮可以申请麦位。自由上麦时可直接加入，需要审批时等主持同意。上麦后点麦克风开始说话，再点一次即可静音。「下麦」会释放麦位。</p>
+          <p>多人可以同时上麦。</p></section>
+        <section id="room-management"><h2>房间管理</h2>
+          <p>管理员可从 Windows 窗口顶部打开「房间管理」，选择要管理的账号。高级管理员可任免普通管理员，也可将身份转让给在线成员。转让立即生效，接任者会收到提醒。</p>
+          <p>禁言期间仍可收听和分享音乐。被强制离场后，账号保持登录，可在提示的冷却时间结束后点击「重新进入房间」。</p>
+        </section>
+        <section id="desktop-settings"><h2>桌面设置与调音</h2>
+          <p>从 Windows 播放器标题栏打开「本地设置」。在「个人偏好」选择窗口外观和收听方式，展开「主持默认值」可调整下次上台的参数。</p>
+          <h3>边调边听，保存预置</h3><p>在「调音台」拖动滑块即可听到变化。调「发送」时，听众会听到处理后的音乐和人声；分享者本机仍播放音乐播放器的原声。调「接收」只影响自己的收听。「取消」还原本次调整，「应用并返回」保存为下次启动的设置。</p>
+          <p>在「本机预置」输入名称并点「另存预置」，可一起保存音乐和人声的四条收发链。以后选择名称，点「载入」试听，或用「覆盖」更新预置。「恢复出厂值」重置四条链，已命名的预置仍可载入。</p>
+          <h3>调整频谱或检查更新</h3><p>「频谱配置」中的动画幅度和音画校准只作用于本机。主持可在下方「频谱样式」调好外圈后点「发布到房间」，听众点「采用主持风格」即可使用。</p>
+          <p>「版本更新」显示本版改动和下载进度。下载完成后，可在方便时点「退出并更新」。</p></section>
+        <section id="help"><h2>常见问题</h2>
+          <details><summary>如何找到正在放歌的播放器？</summary><p>先播放音乐，在共享列表按进程名或窗口标题查找对应播放器。</p></details>
+          <details><summary>为什么进了房间却听不到声音？</summary><p>先看房间里是否有人主持并正在播放音乐。检查输出设备的音量，也可以请主持确认共享的播放器正在出声。</p></details>
+          <details><summary>在哪里下载指定版本？</summary><p>在<a href="https://github.com/LQWWHEN/Audimate-Releases/releases">历史版本</a>中选择所需版本的完整安装包。1.0.x 提供可直接运行的独立播放器。在线安装器会获取当前稳定版。</p></details>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-foot shell">
+    <a class="wordmark" href="./" aria-label="Audimate 首页"><img src="audimate.svg" alt="" width="30" height="30">Audimate</a>
+    <nav aria-label="页脚导航"><a href="guide.html">使用指南</a><a href="https://github.com/LQWWHEN/Audimate-Releases/releases">历史版本</a></nav>
+  </footer>
+</body>
+</html>

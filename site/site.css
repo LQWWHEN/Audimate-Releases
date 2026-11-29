@@ -1,0 +1,102 @@
+:root {
+  color-scheme: light;
+  --ink: #192335;
+  --muted: #4b5a6c;
+  --blue: #2345b7;
+  --ice: #e9eff7;
+  --paper: #f8f9fb;
+  --line: #cbd3df;
+  font: 100%/1.65 "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box; }
+body, h1, h2, h3, p { margin: 0; }
+a { color: inherit; text-underline-offset: .25em; }
+a:hover { color: var(--blue); }
+:focus-visible { outline: 3px solid #b74b0c; outline-offset: 4px; }
+.shell { width: min(88rem, 92%); margin-inline: auto; }
+.skip { position: absolute; left: .5rem; top: -10rem; z-index: 2; padding: .6rem; background: white; }
+.skip:focus { top: .5rem; }
+.site-head, .site-foot, .site-head nav, .site-foot nav, .wordmark, .hero-actions, .button {
+  display: flex; align-items: center;
+}
+.site-head, .site-foot { justify-content: space-between; gap: 1rem; }
+.site-head { min-height: 5.2rem; }
+.wordmark { gap: .6rem; font: 750 1.55rem/1 "Segoe UI", sans-serif; letter-spacing: -.055em; text-decoration: none; }
+.wordmark img { padding: .23rem; border-radius: .45rem; background: var(--ink); }
+.site-head nav, .site-foot nav { gap: clamp(1rem, 3vw, 2.75rem); }
+nav a { text-decoration: none; font-size: .95rem; }
+nav a[aria-current], nav a:hover { text-decoration: underline; }
+.nav-room { border: 1px solid #919da9; border-radius: .5rem; padding: .42rem 1rem; font-weight: 600; }
+.hero { display: grid; grid-template-columns: 1fr 1.02fr; background: var(--ice); border-radius: 1.25rem; overflow: hidden; }
+.hero-copy { padding: clamp(2rem, 4.3vw, 4.8rem); align-self: center; }
+.hero h1 { font-size: clamp(2.75rem, 5.1vw, 5.1rem); line-height: 1.15; letter-spacing: -.06em; font-weight: 800; }
+.hero-copy > p:not(.version) { max-width: 28em; margin: 1.5rem 0 1.85rem; color: #354458; font-size: clamp(1rem, 1.35vw, 1.18rem); }
+.hero-photo { width: 100%; height: 100%; min-height: 100%; object-fit: cover; }
+.hero-actions { gap: .9rem 1.4rem; flex-wrap: wrap; }
+.button { width: fit-content; justify-content: center; gap: .65rem; padding: .78rem 1.15rem; border-radius: .55rem; font-weight: 650; line-height: 1.5; text-decoration: none; }
+.primary { color: white; background: var(--blue); }
+.primary:hover { color: white; background: #16338e; }
+.secondary { color: var(--ink); box-shadow: inset 0 0 0 1px #92a1b8; }
+.windows { width: 1rem; height: 1rem; background: linear-gradient(to right, transparent 44%, var(--blue) 44% 55%, transparent 55%), linear-gradient(to bottom, transparent 44%, var(--blue) 44% 55%, transparent 55%), white; }
+.version { margin-top: .8rem; color: var(--muted); font-size: .85rem; }
+.version > span[aria-hidden] { padding-inline: .25em; }
+.text-link { font-weight: 600; font-size: .97rem; }
+.about { padding: clamp(2.8rem, 5vw, 5rem) 0; }
+.section-intro { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 1.65rem; }
+h2 { font-size: clamp(1.7rem, 2.8vw, 2.7rem); line-height: 1.25; letter-spacing: -.045em; }
+h3 { font-size: 1.22rem; line-height: 1.5; }
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+.features article { border-top: 2px solid var(--ink); padding: 1.1rem 0 0; }
+.features h3 { display: flex; align-items: center; gap: .7rem; margin-bottom: .55rem; }
+.features p, .download-section p, .chapters p { color: var(--muted); }
+.glyph { display: inline-grid; width: 1.35rem; height: 1.35rem; place-items: center; color: var(--blue); line-height: 1; font-family: "Segoe UI Symbol", sans-serif; }
+.record { border-radius: 50%; border: .4rem double var(--blue); }
+.record::after { content: ""; border: 2px solid var(--blue); border-radius: 50%; }
+.voice { font-size: 1.65rem; font-weight: 800; }
+.handoff { font-size: 1.45rem; }
+.download-section { padding: clamp(1.4rem, 3.6vw, 3.6rem); background: var(--ice); border-radius: 1rem; display: grid; grid-template-columns: .85fr 1fr; gap: 2rem; }
+.download-section > div > p { margin: .75rem 0 1rem; }
+.release-number { color: var(--blue); font-weight: 600; }
+.package-list > div { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.package-list > div + div { margin-top: 1.1rem; padding-top: 1.1rem; border-top: 1px solid var(--line); }
+.package-list .button { flex: none; font-size: .94rem; }
+.site-foot { min-height: 7rem; color: var(--muted); }
+.site-foot .wordmark { font-size: 1.12rem; }
+.site-foot .wordmark img { width: 1.55rem; height: 1.55rem; }
+.manual { border-top: 1px solid var(--line); padding-block: 2.8rem; }
+.manual h1 { font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1.15; margin-bottom: 2.5rem; letter-spacing: -.05em; }
+.manual-body { display: grid; grid-template-columns: minmax(9rem, 1fr) minmax(0, 2.8fr); gap: 2.5rem; align-items: start; }
+.contents { position: sticky; top: 1rem; display: grid; gap: .6rem; border-left: 3px solid var(--blue); padding-left: 1rem; }
+.chapters { max-width: 46rem; }
+.chapters section { scroll-margin-top: 1rem; padding-bottom: 2rem; }
+.chapters section + section { border-top: 1px solid var(--line); padding-top: 2rem; }
+.chapters h2 { font-size: 1.65rem; margin-bottom: .85rem; }
+.chapters h3 { margin-top: 1rem; }
+.chapters p { margin: .6rem 0; }
+.chapters p a { color: var(--blue); }
+details { border-bottom: 1px solid var(--line); padding: .8rem 0; }
+summary { font-weight: 600; cursor: pointer; }
+@media (max-width: 52rem) {
+  .hero-copy { padding: 2rem 1.5rem; }
+  .features { gap: 1.25rem; }
+  .download-section { grid-template-columns: 1fr; gap: 1rem; }
+}
+@media (max-width: 42rem) {
+  .site-head { flex-wrap: wrap; gap: .7rem; padding-block: 1rem; }
+  .site-head nav { gap: .85rem; flex-wrap: wrap; }
+  .nav-room { padding: .25rem .55rem; }
+  .hero { grid-template-columns: 1fr; }
+  .hero-photo { height: auto; aspect-ratio: 1.95; min-height: 0; }
+  .hero-copy { padding: 1.8rem 1.35rem 1.5rem; }
+  .hero-copy > p:not(.version) { margin-block: 1rem 1.3rem; }
+  .hero-actions { gap: .85rem; }
+  .features, .manual-body { grid-template-columns: 1fr; }
+  .section-intro { align-items: start; flex-direction: column; gap: .4rem; }
+  .features article { padding-top: .85rem; }
+  .package-list > div { align-items: flex-start; flex-wrap: wrap; }
+  .site-foot { flex-wrap: wrap; padding-block: 1.5rem; }
+  .contents { position: static; display: flex; flex-wrap: wrap; gap: .6rem 1rem; }
+  .contents strong { width: 100%; }
+}

@@ -1,0 +1,136 @@
+{
+  "stable": "1.8.0",
+  "versions": {
+    "1.0.0": {
+      "assets": {
+        "Audimate_Windows-x64_1.0.0.exe": "13b74cd27be1178f515771cab4e82eca8d3bd9055d991042c80ddee94fbb1e05"
+      },
+      "notes": [
+        "在 Windows 播放器里加入音乐房间，分享指定应用的声音，或收听主持人正在播放的音乐。",
+        "播放器支持检查官方签名更新。下载完成后，可自行选择退出并切换到新版的时间。"
+      ]
+    },
+    "1.0.1": {
+      "assets": {
+        "Audimate_Windows-x64_1.0.1.exe": "20813c77784d3c06aa7540ca2f461a4e84f4a9cf38f2edd3cb5f2d7a2b2ff0bf"
+      },
+      "notes": [
+        "操作结果和异常提示集中在窗口左上角显示，减少对主界面布局的干扰。"
+      ]
+    },
+    "1.1.0": {
+      "assets": {
+        "Audimate_Setup_Windows-x64_1.1.0.exe": "e496d05ddaa65ddc49eac4f5589e9e447592abdb109fdada516a7cf829c5f428",
+        "Audimate_Windows-x64_1.1.0.exe": "33bbc35578ea6144196028821f2c7d22b5e8f9ec02994f82e7de31c8274cbe46",
+        "Audimate_Online_Windows-x64_1.1.0.exe": "c6b2a051e81510710c459304d28a15315301222f33143dd446d940ae97638b39"
+      },
+      "notes": [
+        "新增完整安装包和在线安装器，支持开始菜单和桌面快捷方式。",
+        "更新后仍可从原快捷方式启动。在本地设置里可以回退到最近安装过的版本。"
+      ]
+    },
+    "1.2.0": {
+      "assets": {
+        "Audimate_Setup_Windows-x64_1.2.0.exe": "1bd9a22fc3c2729cb18b5fb5273def007fd12dd5b3f4a31961bff968caee194c",
+        "Audimate_Windows-x64_1.2.0.exe": "1be0da6f537bf012253b77ef297f4c924ed2c0c6d37e7c42a8da5c9cfd927675",
+        "Audimate_Online_Windows-x64_1.2.0.exe": "e93873e37ccab33ea24f1450455c65c951b0820db6acf46795aa11e4427d905d"
+      },
+      "notes": [
+        "上下台和曲目切换时，唱片、标题及底栏控件的位置更稳定。",
+        "接替请求会弹窗提醒。主持人可以暂缓处理，再从侧栏返回申请。",
+        "听众可以在个人设置里调整自动同步阈值，也可以沿用房间设置。"
+      ]
+    },
+    "1.3.0": {
+      "assets": {
+        "Audimate_Setup_Windows-x64_1.3.0.exe": "c410b14bc9479cfaf12ce538360eddbf313091a7b5a8ed962bfeeba8ee7b38ce",
+        "Audimate_Windows-x64_1.3.0.exe": "25d4c79371ac697ccd6cf97271867e8f3fae5b0b0630f7351982a771a6015d73",
+        "Audimate_Online_Windows-x64_1.3.0.exe": "c5f4b44e54796122ac08ea8b341ceaf4f0da5499396838d8100185721df2544a"
+      },
+      "notes": [
+        "Windows 主持人可选择麦克风作为音源，也可边分享应用声音边说话。",
+        "本轮设置支持分别调节应用音量、麦克风音量及麦克风静音。"
+      ]
+    },
+    "1.4.0": {
+      "assets": {
+        "Audimate_Setup_Windows-x64_1.4.0.exe": "7d83af3d59d814a55a7401c25d6d09233b16c4b314ca223a4b623d2316eb2286",
+        "Audimate_Windows-x64_1.4.0.exe": "78fd7f26370003f033114087eb42c17fd79daa55d782e3df324d4707a57fcc59",
+        "Audimate_Online_Windows-x64_1.4.0.exe": "8db43aeb2410aa4d7e601fd51dca95e75c4bf7f1ba2247359f796873909bdf85"
+      },
+      "notes": [
+        "为运维端做更新适配"
+      ]
+    },
+    "1.5.0": {
+      "assets": {
+        "Audimate_Setup_Windows-x64_1.5.0.exe": "2ea9fd6ddc389c61e947939a0cc06f1838cfaf46acdbd8f4df4d80d64a9848c9",
+        "Audimate_Windows-x64_1.5.0.exe": "6d21b706afaea1ae58ca151c3ea35cc5fafc11129252c449a7a30b791e905572",
+        "Audimate_Online_Windows-x64_1.5.0.exe": "19da7cf99145ade428317c6ba682d147c3cf726655befabd271bbbde8dca9953"
+      },
+      "notes": [
+        "支持多人同时上麦。主持人可开放自由上麦或逐个审批，申请在 10 秒后自动过期。",
+        "底栏可上麦、开关麦克风、选择录音设备及调节音量。"
+      ]
+    },
+    "1.5.1": {
+      "assets": {
+        "Audimate_Setup_Windows-x64_1.5.1.exe": "cf6bcad7957e7f67c5ad5608d58f4e3d499a1f2532ed6327b13497dd6ff18db3",
+        "Audimate_Windows-x64_1.5.1.exe": "c153b6cee82bd4332a65cf7d0c2eb007d6fb5d395e4abca0157c6c44822ed783",
+        "Audimate_Online_Windows-x64_1.5.1.exe": "e81c0aee6c72f40c331f3ae36d7302099d2cff1fea799b6b564842448bcd23a8"
+      },
+      "notes": [
+        "修复点击上麦时主界面按钮短暂闪烁的问题。",
+        "唱片频谱同时响应音乐、本机麦克风和远端人声，本机人声频谱及电平会跟随开麦音量。"
+      ]
+    },
+    "1.5.2": {
+      "assets": {
+        "Audimate_Setup_Windows-x64_1.5.2.exe": "b194a78984a181d589661e022a57ffc219952a90324d363a051ac0e02d022b78",
+        "Audimate_Windows-x64_1.5.2.exe": "6325efd9304ca86115a0bcb6712ac6257fe09ea54bc8ace7f7ada488b987f909",
+        "Audimate_Online_Windows-x64_1.5.2.exe": "76971f403892482605ffd63b7b3b80c4d0c71adc1256366627c5afaafa58af28"
+      },
+      "notes": [
+        "修复分享音乐后上麦、尚未打开麦克风时动画持续掉帧的问题。短暂停顿后会从最近的语音继续播放。",
+        "唱片和封面过渡改用高精度时钟。左右电平独立更新，音量变化时减少主界面重复刷新。",
+        "在客户端更新窗口可以查看本版说明，跨版本升级时也能看到中间各版的改动。"
+      ]
+    },
+    "1.6.0": {
+      "assets": {
+        "Audimate_Setup_Windows-x64_1.6.0.exe": "e989156949bf9e482cd06c9f0ccb0dd7f979acbacdd4ee4d9811f43e0ae0860e",
+        "Audimate_Windows-x64_1.6.0.exe": "905e1f85505c7a2848cc767d67edbc94b8d9eb4a953d03d52a5b70e96f5d9e13",
+        "Audimate_Online_Windows-x64_1.6.0.exe": "a441888e654e556322d58252a0bce78e007692ff685a1ae824dc2ebcf0c1334b"
+      },
+      "notes": [
+        "本地设置新增个人调音台，可调节音量、混响、三段均衡和压缩。设置在换房和重启后保留。",
+        "普通模式按发送或接收同步调节音乐和人声。高级模式可分别调整四条链路，拖动模块改变处理顺序。",
+        "压缩器可限制采样峰值，前瞻延迟可设为 0～10 毫秒，默认 0 毫秒。"
+      ]
+    },
+    "1.7.0": {
+      "assets": {
+        "Audimate_Setup_Windows-x64_1.7.0.exe": "6eb2d6bb9e7541016772c24eb4520606bee105d7fbcdbf98a41a0a989f849048",
+        "Audimate_Windows-x64_1.7.0.exe": "9671b4dfd6d214dfd390c73bf5c3a42b60ad1538e37e1cfab8426fd28b83af86",
+        "Audimate_Online_Windows-x64_1.7.0.exe": "551bbfccfbd0b584f95d8506b8b233595fc5f57b48594e909173e9538247c031"
+      },
+      "notes": [
+        "调音台支持边调边听。发送设置实时作用于房间听众，接收设置作用于本机。点击「取消」可还原，「应用」可保存。",
+        "四条音频链可以整套另存为本机预置、覆盖、载入，或一键恢复出厂值。重启后仍可使用保存的预置。",
+        "修复混响遇到连续重音时可能产生的削波毛刺。调参时会平滑切换并保留仍在使用的混响尾音。",
+        "本地设置分为个人偏好、频谱配置、调音台和版本更新。动画幅度和音画校准只作用于本机，主持仍可单独发布频谱样式。"
+      ]
+    },
+    "1.8.0": {
+      "assets": {
+        "Audimate_Setup_Windows-x64_1.8.0.exe": "15cbdb2497ec87410f27405fe1a6cbe719dae476e78280960124f34fcad1d652",
+        "Audimate_Windows-x64_1.8.0.exe": "030b41422168fb9760d8f688992bdab41b289c35cedd8c60be6496e6be1b32d5",
+        "Audimate_Online_Windows-x64_1.8.0.exe": "01ac4f125175fe2635873cc58f32f88e1c85132d4a372c0068879c61246ff326"
+      },
+      "notes": [
+        "管理员可在窗口顶部打开房间管理，对下级成员禁言、强制离场或强制主持下台。高级管理员还可任免普通管理员，并将自己的身份转给在线成员。",
+        "接任高级管理员时会收到提醒。被强制离场后保留登录，并显示可以重新进入房间的时间。"
+      ]
+    }
+  }
+}
