@@ -1,5 +1,5 @@
 {
-  "stable": "1.16.2",
+  "stable": "1.16.3",
   "versions": {
     "1.0.0": {
       "assets": {
@@ -251,6 +251,16 @@
         "Audimate_Setup_Windows-x64_1.16.2.exe": "4f871643002e458126d75677182ebe3529e12dd44e4c4e51d4f6997867fa22ff",
         "Audimate_Windows-x64_1.16.2.exe": "a46ca954b019eb2921355296d43033b6a3862a131f6e2d1de84df1a69b5cb7e5",
         "Audimate_Online_Windows-x64_1.16.2.exe": "66204fa86131e4b4ce926b278ac3996216b50061d40995bc5d8d1398614fe2f7"
+      },
+      "notes": [
+        "为运维端做更新适配"
+      ]
+    },
+    "1.16.3": {
+      "assets": {
+        "Audimate_Setup_Windows-x64_1.16.3.exe": "191443c2142bbe164fc18b54269c5f3c58e2a24953a5e4987dd50ee4b6ccc5d7",
+        "Audimate_Windows-x64_1.16.3.exe": "2cb114127b1ad6cbb2318803c8d96e631a71d1340be47d03af71853186841853",
+        "Audimate_Online_Windows-x64_1.16.3.exe": "eeef8eb9073348ae2dbd2aac464e0a009b4afbc8518138791d23382f9b241808"
       },
       "notes": [
         "为运维端做更新适配"
