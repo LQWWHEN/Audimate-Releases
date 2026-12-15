@@ -1,5 +1,5 @@
 {
-  "stable": "1.28.0",
+  "stable": "1.28.1",
   "versions": {
     "1.0.0": {
       "assets": {
@@ -425,6 +425,16 @@
       "notes": [
         "在房内聊天框输入 / 查看当前可用的指令。用上下方向键选择、Tab 补全，或直接点击建议，确认后按回车发送。",
         "输入指令后可继续选择房内成员、禁言时长或点歌曲源。管理员调整指令后，提示会自动更新。"
+      ]
+    },
+    "1.28.1": {
+      "assets": {
+        "Audimate_Setup_Windows-x64_1.28.1.exe": "95eabcd83ab2d00af169f6a7755e274a8223fe8fb544a25674b098864e7e09be",
+        "Audimate_Windows-x64_1.28.1.exe": "32cad5d8db7df6515ef69a2be90912967f9daa4cc967454a5708d2e187f5953a",
+        "Audimate_Online_Windows-x64_1.28.1.exe": "01be2f6b7192041c89e9493181d694ab5589b936007f1fb8d50dd4d0681b8412"
+      },
+      "notes": [
+        "修复 1.28.0 无法读取 Windows 声音设备的问题，恢复麦克风、播放设备选择和调音台处理。"
       ]
     }
   }
