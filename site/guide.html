@@ -36,9 +36,10 @@
           <p>网络流量有限时选 Opus。如果主持在分享无损音源，可以选择「优先无损」。发现播放落后时，桌面点「立即同步」。</p></section>
         <section id="radio"><h2>电台点歌</h2>
           <p>进入主站公共电台即可点歌。在自有房，本房高级管理员发送 <code>/bot enable</code> 开启电台。真人上台时 Bot 让位，空台后继续播放。输入 <code>/bot status</code> 查看曲源。</p>
-          <p>在聊天框输入 <code>/</code> 查看可用指令。用上下方向键选择、Tab 补全，或点选建议。确认参数后按回车或点击发送。输入 <code>//</code> 可以发送以斜杠开头的普通消息。</p>
+          <p>在聊天框输入 <code>/</code> 查看可用指令。用上下方向键选择、Tab 补全，或点选建议。确认参数后按回车或点击发送。输入 <code>//</code> 可以发送以斜杠开头的普通消息。标有「房内可见」的指令会在聊天室显示原文和参数，包括搜索词。搜索结果和执行回执仅自己可见。</p>
           <p>在聊天框输入 <code>/search 歌名 -a 歌手</code>，加 <code>-e</code> 精确匹配歌名。两分钟内用 <code>/play 1</code> 点播第一项，输入 <code>/queue</code> 查看本房队列。主站优先向网易云发送搜索词。只查服务器曲库可用 <code>/search library:歌名</code>。运维人员可以查看已受理的指令。</p>
-          <p>用 <code>/playlist</code> 查看歌单，输入 <code>/playlist use 3</code> 选择编号 3。当前曲目结束或输入 <code>/skip</code> 后，Bot 先播排队的点歌，再播新歌单。切歌只影响本房电台。</p></section>
+          <p>用 <code>/playlist</code> 查看歌单，输入 <code>/playlist use 3</code> 选择编号 3。当前曲目结束或输入 <code>/skip</code> 后，Bot 先播排队的点歌，再播新歌单。切歌只影响本房电台。下一首加载时保留原曲。</p>
+          <p>用 <code>/order</code> 查看播放顺序。<code>/order random</code> 随机播放（默认），<code>/order sequential</code> 顺序播完下台，<code>/order single</code> 单曲循环，<code>/order loop</code> 列表循环。点歌始终优先。</p></section>
         <section id="host"><h2>主持与接替</h2>
           <h3>用网页分享音频</h3><p>在「主持台」选择「本机音频文件」，选好文件后点击主持或申请主持。获准后从头实时播放，播完自动下台。支持共享音轨的电脑浏览器还可选择音乐标签页或播放器窗口。</p>
           <h3>用桌面端分享播放器的声音</h3><p>先打开音乐播放器，再在声友池点「开始主持」，找到播放器进程并选「共享」。已经有人主持时，点「申请接替」，选好音源后提交，由现任主持确认。</p></section>
