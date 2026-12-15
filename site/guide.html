@@ -37,7 +37,9 @@
         <section id="radio"><h2>电台点歌</h2>
           <p>进入主站公共电台即可点歌。在自有房，本房高级管理员发送 <code>/bot enable</code> 开启电台。真人上台时 Bot 让位，空台后继续播放。输入 <code>/bot status</code> 查看曲源。</p>
           <p>在聊天框输入 <code>/</code> 查看可用指令。用上下方向键选择、Tab 补全，或点选建议。确认参数后按回车或点击发送。输入 <code>//</code> 可以发送以斜杠开头的普通消息。标有「房内可见」的指令会在聊天室显示原文和参数，包括搜索词。搜索结果和执行回执仅自己可见。</p>
-          <p>在聊天框输入 <code>/search 歌名 -a 歌手</code>，加 <code>-e</code> 精确匹配歌名。两分钟内用 <code>/play 1</code> 点播第一项，输入 <code>/queue</code> 查看本房队列。主站优先向网易云发送搜索词。只查服务器曲库可用 <code>/search library:歌名</code>。运维人员可以查看已受理的指令。</p>
+          <p>在聊天框输入 <code>/search 歌名 -a 歌手</code>，加 <code>-e</code> 精确匹配歌名。只搜艺人可用 <code>/search ncm:-a 艺人名</code>，包含合唱。用 <code>/play ncm:-a 艺人名</code> 从网易云前 50 条结果中随机点一首匹配的可播歌曲。</p>
+          <p>每页 6 首，可用 <code>/page next</code> 翻页或 <code>/page 3</code> 跳页。编号跨页连续，<code>/play 7</code> 点播第 7 首。结果有效期 60 秒，翻页成功后重新计时。</p>
+          <p>输入 <code>/queue</code> 查看本房队列。主站优先向网易云发送搜索词。只查服务器曲库可用 <code>/search library:歌名</code>。运维人员可以查看已受理的指令。</p>
           <p>用 <code>/playlist</code> 查看歌单，输入 <code>/playlist use 3</code> 选择编号 3。当前曲目结束或输入 <code>/skip</code> 后，Bot 先播排队的点歌，再播新歌单。切歌只影响本房电台。下一首加载时保留原曲。</p>
           <p>用 <code>/order</code> 查看播放顺序。<code>/order random</code> 随机播放（默认），<code>/order sequential</code> 顺序播完下台，<code>/order single</code> 单曲循环，<code>/order loop</code> 列表循环。点歌始终优先。</p></section>
         <section id="host"><h2>主持与接替</h2>
