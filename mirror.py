@@ -11,6 +11,7 @@ version = os.environ["VERSION"]
 catalog = json.loads(Path("catalog.json").read_text())
 release = catalog["versions"][version]
 tag = "v" + version
+prerelease = release.get("prerelease")
 
 
 def gh(*args):
@@ -29,7 +30,8 @@ with tempfile.TemporaryDirectory() as tmp:
     notes = Path(tmp, "notes.md")
     notes.write_text("\n".join("- " + line for line in release["notes"]), encoding="utf8")
     if existing is None:
-        gh("create", tag, "--draft", "--title", "Audimate " + version, "--notes-file", str(notes))
+        gh("create", tag, "--draft", "--title", "Audimate " + (prerelease or version),
+           "--notes-file", str(notes), *(["--prerelease"] if prerelease else []))
     uploaded = assets()
     for name, digest in release["assets"].items():
         if name in uploaded:
@@ -52,6 +54,9 @@ with tempfile.TemporaryDirectory() as tmp:
         if actual[name]["digest"] != "sha256:" + digest:
             raise ValueError("Uploaded asset failed verification: " + name)
     if existing is None or existing["isDraft"]:
-        gh("edit", tag, "--draft=false", "--latest=" + str(version == catalog["stable"]).lower())
+        if prerelease:
+            gh("edit", tag, "--draft=false", "--prerelease")
+        else:
+            gh("edit", tag, "--draft=false", "--latest=" + str(version == catalog["stable"]).lower())
     elif json.loads(gh("view", tag, "--json", "body"))["body"].strip() != notes.read_text(encoding="utf8").strip():
         gh("edit", tag, "--notes-file", str(notes))
