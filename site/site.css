@@ -67,10 +67,16 @@ p a, .text-link, .manual a:not(.button,.contents a) { color:var(--ice); text-dec
 .version { display:flex; align-items:center; gap:14px; margin-top:14px; font-size:.86rem }
 .version a { text-decoration:none; color:var(--sub); padding-right:14px; border-right:1px solid var(--line); line-height:1 }
 .version a:hover { text-decoration:underline }
-.landscape { position:relative; min-width:0 }
-.landscape canvas { width:100%; height:auto; display:block }
-.landscape figcaption { position:absolute; inset:auto 0 0; font-size:1.06rem; font-weight:600; text-align:center }
-.landscape figcaption span { font-weight:400; display:block; font-size:.81rem; color:var(--sub); letter-spacing:.02em }
+.landscape { position:relative; min-width:0; aspect-ratio:620/510; user-select:none; -webkit-user-select:none }
+.landscape canvas { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); pointer-events:none }
+#tides { width:120%; height:100% }
+#sunset { width:58.0645%; height:auto }
+#amplitude {
+  position:absolute; inset:-5% 0; clip-path:inset(50%); touch-action:none;
+  cursor:grab; outline:none; -webkit-tap-highlight-color:transparent
+}
+#amplitude:active { cursor:grabbing }
+#amplitude:focus-visible { background:var(--focus); opacity:.15 }
 .about,.download-section { padding-block:clamp(54px,7.6vw,112px); border-top:1px solid var(--line); display:grid; grid-template-columns:32% 1fr; gap:5% }
 .section-intro h2 { line-height:1.36; margin-bottom:23px }
 .features { display:grid; grid-template-columns:1fr 1fr; gap:46px 8% }
@@ -129,8 +135,7 @@ details { border-bottom:1px solid var(--line) }
   .hero-copy>p:first-of-type { max-width:29em; margin:1rem auto 0; line-height:1.75 }
   .hero-actions { margin-top:1.55rem }
   .landscape { width:min(104%,420px,54svh); margin-bottom:18px }
-  .landscape figcaption { font-size:.8rem; bottom:-8px }
-  .landscape figcaption span { font-size:.7rem }
+  #tides { width:min(120%,100vw - 20px) }
   .manual-body { display:block }
   .guide-head { margin-bottom:1.6rem }
   .contents { position:static; max-height:none; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; margin-bottom:2rem }

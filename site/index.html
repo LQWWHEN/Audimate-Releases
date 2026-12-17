@@ -14,8 +14,8 @@
   <meta name="description" content="用声友池和朋友实时分享播放器里的声音。一起看频谱、认歌名、轮流放歌，也能上麦聊聊正在听的音乐。">
   <title>Audimate 声友池 看见声音 听见彼此</title>
   <link rel="icon" href="audimate.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="site.css?v=studio">
-  <script src="site.js?v=studio" defer></script>
+  <link rel="stylesheet" href="site.css?v=ripple">
+  <script src="site.js?v=ripple" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">跳到正文</a>
@@ -40,9 +40,11 @@
         </div>
         <p class="version"><a href="#downloads">v<span data-version>2.0.0 Beta</span></a><span>Windows x64 完整安装包</span></p>
       </div>
-      <figure class="landscape" aria-label="调音室的唱片、音量刻度与环形频谱示意">
-        <canvas id="tides" width="1240" height="1080" aria-hidden="true"></canvas>
-        <figcaption>潮汐之间 <span>Audimate Ensemble</span></figcaption>
+      <figure class="landscape" aria-label="调音室环形频谱">
+        <canvas id="tides" aria-hidden="true"></canvas>
+        <canvas id="sunset" width="720" height="720" aria-hidden="true"></canvas>
+        <div id="amplitude" role="slider" tabindex="0" aria-label="频谱振幅"
+             aria-valuemin="0" aria-valuemax="100" aria-valuenow="74"></div>
       </figure>
     </section>
 
