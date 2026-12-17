@@ -67,6 +67,7 @@
     let dark, width, waveInk, halo, fill, edge;
     let time = 0, last = null, frame = 0, visible = false;
     let level = Number(ring.getAttribute("aria-valuenow"));
+    let amplitude = level;
     let dragging = null, hover = false;
 
     function resize() {
@@ -106,8 +107,15 @@
 
     function drawWaves() {
       c.beginPath();
+      // Scale the whole envelope, including the distance between traces.
+      // At zero one stroke replaces all 29 coincident paths.
+      const gain = amplitude / 74;
+      if (!gain) {
+        c.moveTo(-width,0);
+        c.lineTo(width,0);
+      }
       // A shared travelling phase keeps both sides moving to the right.
-      for (let i=-14;i<=14;i++) {
+      for (let i=-14;gain && i<=14;i++) {
         const p = i/14;
         const drift = 1+.21*Math.sin(time*.49+p*.6);
         for (let x=-width; x<=width; x+=3) {
@@ -117,12 +125,12 @@
             + 16*Math.sin((x-14*time)*.057-p*.51)
             + 24*Math.cos((x-19*time)*.014+p)
             + p*(38+7*Math.sin(time*.36));
-          if (x===-width || (x>=140 && x<143)) c.moveTo(x,y);
-          else c.lineTo(x,y);
+          if (x===-width || (x>=140 && x<143)) c.moveTo(x,y*gain);
+          else c.lineTo(x,y*gain);
         }
       }
       c.lineWidth = 1.05;
-      c.globalAlpha = .86+.14*Math.cos(time*.46);
+      c.globalAlpha = 1+Math.min(1,gain)*.14*(Math.cos(time*.46)-1);
       c.strokeStyle = waveInk;
       c.stroke();
       c.globalAlpha = 1;
@@ -145,7 +153,7 @@
       }
       for (let i=0;i<count;i++) {
         const strength = .82*bands[i]+.09*(bands[(i+count-1)%count]+bands[(i+1)%count]);
-        const r = 147 + level*.67*strength;
+        const r = 147 + amplitude*.67*strength;
         const a = tau*i/count + time*.134 - .92;
         xs[i] = Math.cos(a)*r;
         ys[i] = Math.sin(a)*r;
@@ -189,6 +197,7 @@
     function draw() {
       c.clearRect(-width,-255,width*2,510);
       c.fillStyle=halo; c.fillRect(-255,-255,510,510);
+      // Back to front. The semi-transparent ribbon sits above the waves.
       drawWaves();
       drawSpectrum();
       drawDial();
@@ -196,18 +205,22 @@
     function animate(now) {
       // Slow ambient motion does not need every frame on 120/144 Hz displays.
       if (last===null || now-last>=15.5) {
-        if (last!==null) time+=Math.min(now-last,80)/1000;
+        const dt=last===null ? 0 : Math.min(now-last,80);
+        time+=dt/1000;
+        amplitude+=(level-amplitude)*(1-Math.exp(-dt/90));
+        if (Math.abs(level-amplitude)<.1) amplitude=level;
         last=now;
         draw();
       }
-      frame=requestAnimationFrame(animate);
+      frame=amplitude || level ? requestAnimationFrame(animate) : 0;
     }
     function sync() {
-      if (visible && !document.hidden && !reduced.matches) {
+      if (visible && !document.hidden && !reduced.matches && (level || amplitude)) {
         if (!frame) frame=requestAnimationFrame(animate);
       } else {
         cancelAnimationFrame(frame);
         frame=0; last=null;
+        if (amplitude!==level) { amplitude=level; draw(); }
       }
     }
 
@@ -215,6 +228,7 @@
       level=Math.max(0,Math.min(100,Math.round(value)));
       ring.setAttribute("aria-valuenow",level);
       ring.setAttribute("aria-valuetext",level+"%");
+      sync();
       draw();
     }
     // Clip the HTML slider itself so touch-action only applies near the rim.
