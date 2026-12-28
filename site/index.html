@@ -35,10 +35,10 @@
         <h1 id="hero-title">看见声音<br><span>听见彼此</span></h1>
         <p>实时分享播放器里的声音，<br>和朋友一起看频谱、点歌、开麦聊天。</p>
         <div class="hero-actions">
-          <a class="button primary" data-installer="Setup" href="https://github.com/LQWWHEN/Audimate-Releases/releases/download/v1.99.2/Audimate_Setup_Windows-x64_1.99.2.exe"><span class="windows" aria-hidden="true"></span>下载 Windows 客户端</a>
+          <a class="button primary" data-installer="Setup" href="https://github.com/LQWWHEN/Audimate-Releases/releases/download/v1.99.3/Audimate_Setup_Windows-x64_1.99.3.exe"><span class="windows" aria-hidden="true"></span>下载 Windows 客户端</a>
           <a class="button" href="https://47.117.140.201/room/"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>进入网页版</a>
         </div>
-        <p class="version"><a href="#downloads">v<span data-version>2.0.0 Beta 3</span></a><span>Windows x64 完整安装包</span></p>
+        <p class="version"><a href="#downloads">v<span data-version>2.0.0 Beta 4</span></a><span>Windows x64 完整安装包</span></p>
       </div>
       <figure class="landscape" aria-label="调音室环形频谱">
         <canvas id="tides" aria-hidden="true"></canvas>
@@ -82,14 +82,14 @@
     </section>
 
     <section id="downloads" class="download-section" aria-labelledby="download-title">
-      <div><h2 id="download-title">下载声友池</h2><p>Windows x64 <span class="release-number">v<span data-version>2.0.0 Beta 3</span></span></p>
+      <div><h2 id="download-title">下载声友池</h2><p>Windows x64 <span class="release-number">v<span data-version>2.0.0 Beta 4</span></span></p>
       </div>
       <div class="package-list">
-        <div><div><h3>完整安装包</h3><p>包含完整客户端，可离线安装。</p></div><a class="button primary" data-installer="Setup" href="https://github.com/LQWWHEN/Audimate-Releases/releases/download/v1.99.2/Audimate_Setup_Windows-x64_1.99.2.exe">下载完整安装包</a></div>
-        <div><div><h3>在线安装器</h3><p>运行时联网获取当前推送版本。</p></div><a class="button secondary" data-installer="Online" href="https://github.com/LQWWHEN/Audimate-Releases/releases/download/v1.99.2/Audimate_Online_Windows-x64_1.99.2.exe">下载在线安装器</a></div>
+        <div><div><h3>完整安装包</h3><p>包含完整客户端，可离线安装。</p></div><a class="button primary" data-installer="Setup" href="https://github.com/LQWWHEN/Audimate-Releases/releases/download/v1.99.3/Audimate_Setup_Windows-x64_1.99.3.exe">下载完整安装包</a></div>
+        <div><div><h3>在线安装器</h3><p>运行时联网获取当前推送版本。</p></div><a class="button secondary" data-installer="Online" href="https://github.com/LQWWHEN/Audimate-Releases/releases/download/v1.99.3/Audimate_Online_Windows-x64_1.99.3.exe">下载在线安装器</a></div>
       </div>
       <div class="version-details">
-        <div id="release-notes"><h3>本版更新内容</h3><ul><li>声友池 2.0.0 Beta 3（更新编号 1.99.2）。保留现有账号和本机设置。</li><li>减少多核电脑上的内存预分配，缓解同时运行游戏、连麦和共享时内存占用突然升高的问题。</li><li>修复反复开启和停止屏幕共享后采集对象与画面缓存未释放的问题。未观看时减少画面缓冲占用，保留原有共享分辨率和帧率。</li><li>改善结束观看、重连和音频发布失败时的资源回收。</li></ul></div>
+        <div id="release-notes"><h3>本版更新内容</h3><ul><li>声友池 2.0.0 Beta 4（更新编号 1.99.3）。保留现有账号和本机设置。</li><li>收听音乐时增加 60 毫秒预缓冲，使用独立线程向播放设备送入音频，减少短时调度延迟引起的断音。起播和断流恢复时会多等一小段时间。</li><li>连麦按发言者独立缓冲和恢复，减少个别语音流短时断供对收听的影响。</li></ul></div>
         <a class="text-link" href="https://github.com/LQWWHEN/Audimate-Releases/releases">历次更新内容与旧版下载</a>
       </div>
     </section>
