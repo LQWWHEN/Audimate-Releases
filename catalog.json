@@ -1,5 +1,5 @@
 {
-  "stable": "1.99.6",
+  "stable": "1.99.7",
   "versions": {
     "1.0.0": {
       "assets": {
@@ -558,6 +558,19 @@
         "贴纸在播放器主页面播放一次，不影响点击。可在「表情」里关闭本机贴纸动效，仍可发送和阅读贴纸。"
       ],
       "prerelease": "2.0.0 Beta 7"
+    },
+    "1.99.7": {
+      "assets": {
+        "Audimate_Setup_Windows-x64_1.99.7.exe": "920f9dcaebe1e761e2f3cd69828b1403b07b030795c12c16de4d0afb4f2b7fe6",
+        "Audimate_Windows-x64_1.99.7.exe": "e9299f1ddb016107ec79ff8b224dfc3e0ddec77e8af0531b31f326c1ad621701",
+        "Audimate_Online_Windows-x64_1.99.7.exe": "d3ed9cac7e4580411161b262d74dd4c323264cac884a936687df483b9621568d"
+      },
+      "notes": [
+        "声友池 2.0.0 Beta 8（更新编号 1.99.7）。升级保留现有账号和本机设置。",
+        "打开聊天或好友侧栏时，动态贴纸会避开侧栏，减少发出后看不到动画的情况。",
+        "播放器隐藏时清空贴纸，返回后不会补播。最后一张播完后空闲 30 秒会释放贴纸素材缓存。"
+      ],
+      "prerelease": "2.0.0 Beta 8"
     }
   }
 }
